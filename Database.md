@@ -28,6 +28,7 @@ Crie as entities na pasta `database\entity`, sempre herdando da classe `Anthraxi
 
 ## Migrations
 
+
 As migrations ja são configuradas automaticamente ao configurar o arquivo `.env`, porém se quiser modificar as configurações apenas altere o s arquivos: 
 
 `migrations.php`
@@ -39,7 +40,3 @@ Use os commandos do **Doctrine ORM** para trabalhar com as migrations.
 [Doctrine ORM Migrations](https://www.doctrine-project.org/projects/doctrine-migrations/en/1.7/reference/generating_migrations.html#generating-migrations)
 
 
-É possível modificar 
-
-
- 
