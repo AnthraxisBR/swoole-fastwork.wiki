@@ -29,6 +29,6 @@ A rota aceita subrotas (subnivies), que podem ou não ser parametrizadas, e segu
 
 Também é possível declarar que está rota irá ser integrada com a ferramente nativa de GraphQL do FastWork, no caso deverá ser informado qual a classe de Objeto que referecia a está rota.
 
-O uso do GraphQL se encontra em:
+O uso do GraphQL se encontra em: https://github.com/AnthraxisBR/swoole-fastwork/wiki/GraphQL
 
 O uso das Action se encontra em:
