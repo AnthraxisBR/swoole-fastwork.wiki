@@ -21,13 +21,11 @@ Para conseguir o serviço TaskManager, é necessário criar um rota, e usa-lo co
 Para fazer isso, apenas crie um rota, ou use uma ja existente, e adicione 'TaskManager' aos parametros da função que irão precisar iniciar um task.
 
  
-class Tasks extends Actions
-{
-
-    public function create(TasksManager $TasksManager, Request $request)
+    class Tasks extends Actions
     {
-        $TasksManager->signature('Users@insertUser');
-        return $TasksManager->startTask($request->getData(),$request->getHeaders(),$request->getServerJson());
+        public function create(TasksManager $TasksManager, Request $request)
+        {
+            $TasksManager->signature('Users@insertUser');
+            return $TasksManager->startTask($request->getData(),$request->getHeaders(),$request->getServerJson());
+        }
     }
-
-}
