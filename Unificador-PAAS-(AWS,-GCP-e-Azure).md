@@ -21,6 +21,10 @@ O Unificador PAAS, não só permite o uso de ObjectStorage, mas também o uso de
  - EC2 <> Compute Engine <> Azure VM 
  - ECS <> Kubernets Engine <> Azure Container Instances
 
+Exemplo 2:
+
+É possível subir um instancia de servidor, em qualquer uma das 3 plataformas, com o mesmo código, sendo o que importa a configuração, se houver necessidade de migrar da AWS para GCp por exemplo, não é necessário alterar nenhum código da infraestrutura. 
+
 Esse é o previsato inicial do projeto, e deverá estar pronto até a primeira versão 100% usual.
 
 **Service in Tasks**
