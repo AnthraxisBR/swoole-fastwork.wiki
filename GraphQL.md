@@ -25,39 +25,34 @@ Dentro dessa pasta, crie uma nova pasta com o nome 'Fields', e la dentro seram d
 
 O Field deve seguir o exemplo:
 
-`final class SearchUsers extends FwField`
-{
 
-    public $field = null;
-
-    public $type = 'string';
-
-    public $args = [
-        'id' => 'nonnull::int'
-    ];
-
-    public $resolve;
-
-    public $entity = null;
-
-    public function __construct(FwObjectType $obj, $entity = null)
+    final class SearchUsers extends FwField
     {
-        parent::__construct($obj = $obj, null, $entity = $entity);
+    
+        public $responses = [
+            ItemNotFoundException::class => 'Nenhum usuário localizado com o primaryKey: %s',
+            DatabaseExceptions::class => 'Erro ao comunicar com o banco de dados',
+            Exception::class => "Um erro não identificado ocorreu ao executar a query"
+        ];
+    
+        public $type = Type::STRING;
+    
+        public $args = [
+            'id' => NonNull::INT
+        ];
+    
+        public function resolve(array $args)
+        {
+            return $this->entity->unique($args['id']);
+        }
+    
     }
-
-    public function resolve($root, $args)
-    {
-        return $this->entity->unique($args['id']);
-    }
-
-}
-
 Após isso, apenas basta chamar as rotas com o método POST.
 
 Informando no corpo da requisição:
 
-`{
-    "query": "query { SearchUsers(id: 1 ) }"
-}`
+    {
+        "query": "query { SearchUsers(id: 1 ) }"
+    }
 
 O FastWork se responsabiliza por montar o restante da estrutura.
