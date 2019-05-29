@@ -1,25 +1,32 @@
 O FastWork prevê dois tipos de roteamento, resources (ainda em desenvolvimento), e um roteamente declarativo.
 
-As rotas serão declaradas dentro do arquivo `config/routes.yaml`:
+As rotas serão declaradas dentro do arquivo `routes/routes.php`:
 
 Nesse arquivo as rovem informar todo a sua estrutura, partindo de um prefixo:
 
-  `routes:
-     prefix: 'api'
-     api:
-       users:
-         action: Users
-         methods:
-           GET: index
-           POST: store
-         graphql: Users
-         subroutes:
-             <int:id>:
-               action: Users
-               methods:
-                 GET: get_user
-                 PUT': update
-   `
+    $routes = Route::implements(
+        $prefix = 'api',
+        $routes =
+        [
+            (new Multiple(
+                ['POST','GET']
+            ))
+                ->name('\users')
+                ->actionPost('Users@store')
+                ->actionGet('Users@index')
+                ->graphqlEnabled(true),
+
+            (new Get())
+                ->name('\users\<int:id>')
+                ->args(['id'])
+                ->action('Users@get_user'),
+
+            (new Post())
+                ->name('\tasks')
+                ->action('Tasks@create')
+        ]
+    );
+
 
 A estrutura deve usar i nome de prefixo, e jna chave dro profixo declarar os nomes das rotas.
 
