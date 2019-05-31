@@ -15,6 +15,8 @@ A Configuração base, é definida no arquivo `config/database.yaml`:
             password: 'swoole'
             dbname: 'swoole'
 
+Para utilizar com driver mysql swoole informe o driver como 'swoole_mysql'.
+
 Para usar mais de um conexão:
 
     databases:
