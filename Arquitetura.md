@@ -22,7 +22,7 @@ Assync Provider
 
 Veja o modulo: [Service Providers](https://github.com/AnthraxisBR/swoole-fastwork/wiki/Service-Providers)
 
-** Estrutura de injeção de objetos **
+**Estrutura de injeção de objetos**
 
 O FastSwoole possui em sua maior parte dos recursos nativos, operando com base na injeção de objetos, o exemplo é a declaração de uma Cloud Function com o Unificador PAAS, onde o mesmo objeto, serve para criar Cloud Function tanto na AWS, GCP ou Azure, apenas alterando qual é o provider do serviço.
 
