@@ -1,7 +1,7 @@
 * [Arquitetura](https://github.com/AnthraxisBR/swoole-fastwork/wiki/Arquitetura)
 * [Configurações](https://github.com/AnthraxisBR/swoole-fastwork/wiki/Configuracoes)
 * [Banco de dados](https://github.com/AnthraxisBR/swoole-fastwork/wiki/Database)
-   * [Configurações de banco de dados](https://github.com/AnthraxisBR/swoole-fastwork/wiki/Configuracoes-de-Banco-de-Dados)
+   * [Configurações](https://github.com/AnthraxisBR/swoole-fastwork/wiki/Configuracoes-de-Banco-de-Dados)
    * [Entities](https://github.com/AnthraxisBR/swoole-fastwork/wiki/Entidades)
    * [Migrations](https://github.com/AnthraxisBR/swoole-fastwork/wiki/Migrations)
    * [Redis](https://github.com/AnthraxisBR/swoole-fastwork/wiki/Redis)
