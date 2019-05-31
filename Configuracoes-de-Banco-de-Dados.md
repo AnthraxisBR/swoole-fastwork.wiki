@@ -2,6 +2,8 @@
 
 O FastWork integra com Doctrine de forma natural, significando que as formas de configurações padrões do Doctrine irão funcionar com o FastWork sem modificações. 
 
+Veja: https://www.doctrine-project.org/
+
 A Configuração base, é definida no arquivo `config/database.yaml`:
 
     databases:
