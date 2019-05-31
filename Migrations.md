@@ -1,4 +1,4 @@
-O uso de migration no FastWork, é o memso utilizado pelo Doctrine, incluido os comandos. 
+O uso de migration no FastWork, é o mesmo utilizado pelo Doctrine, incluido os comandos e todos os detalhes. 
 
 As migrations podem ser criadas manualmente ou geradas através de um schema existente, para compreender verifique a documentação oficial:
 
