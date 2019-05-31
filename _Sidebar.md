@@ -1,5 +1,6 @@
 * [Arquitetura](https://github.com/AnthraxisBR/swoole-fastwork/wiki/Arquitetura)
 * [Configurações](https://github.com/AnthraxisBR/swoole-fastwork/wiki/Configuracoes)
+* [Roteamento](https://github.com/AnthraxisBR/swoole-fastwork/wiki/Roteamento)
 * [Banco de dados](https://github.com/AnthraxisBR/swoole-fastwork/wiki/Database)
    * [Configurações](https://github.com/AnthraxisBR/swoole-fastwork/wiki/Configuracoes-de-Banco-de-Dados)
    * [Entidades](https://github.com/AnthraxisBR/swoole-fastwork/wiki/Entidades)
@@ -10,5 +11,4 @@
    * [Firebase](https://github.com/AnthraxisBR/swoole-fastwork/wiki/Firebase)
 * [GraphQL](https://github.com/AnthraxisBR/swoole-fastwork/wiki/GraphQL)
 * [Filas (Tasks Queues)](https://github.com/AnthraxisBR/swoole-fastwork/wiki/Filas-(Tasks-Queues))
-* [Roteamento](https://github.com/AnthraxisBR/swoole-fastwork/wiki/Roteamento)
 * [Unificador PAAS (AWS, GCP e Azure)](https://github.com/AnthraxisBR/swoole-fastwork/wiki/Unificador-PAAS-(AWS,-GCP-e-Azure))
