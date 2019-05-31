@@ -1,3 +1,4 @@
+* [Arquitetura](https://github.com/AnthraxisBR/swoole-fastwork/wiki/Arquitetura)
 * [Database](https://github.com/AnthraxisBR/swoole-fastwork/wiki/Database)
 * [Filas (Tasks Queues)](https://github.com/AnthraxisBR/swoole-fastwork/wiki/Filas-(Tasks-Queues))
 * [GraphQL](https://github.com/AnthraxisBR/swoole-fastwork/wiki/GraphQL)
