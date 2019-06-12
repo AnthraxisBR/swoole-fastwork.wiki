@@ -1,31 +1,34 @@
 O SwooleFastWork é um framework feito em PHP em cima da estrutura do [Swoole](https://www.swoole.co.uk/docs/).
 
-### Resumo
+### Summary
 
-Os recursos fornecidos pelo FastWork são:
+The FastWork framework provides some native fetures:
 
-1. Roteamento 
-2. Permite a injeção de providers  
-3. Integração nativa com Doctrine, e um próprio helper para utilização de QueryBuilder.
+1. Routing
+2. Providers Injection  
+3. Doctrine ORM, own QueryBuilder.
 4. GraphQL. 
-5. Enfileiramento semelhanto ao Celery (Python).
-6. Programação assíncrona com PHP
+5. Task/Queues.
+6. Assync programm PHP ([FastWork Async](https://github.com/AnthraxisBR/fastwork-async))
 7. Unificador PAAS (AWS, GCP e Azure)
 8. Custom Injection
 9. Cloud Functions Python, NodeJS e GO packages
+10. Redis
+11. NoSQL
 
-### Requisitos
+### Requirements
 
 * Linux
 * PHP > 7.2
-* Swoole
+* Swoole (for swoole server)
+* Apache or NGinx or Swoole or FPM
 * composer
 
-### Instalação
+### Installation
 
-Para instalar o SwooleFastWork, é necessário primeiro fazer a instalação do Swooole:
+**Swoole Installation**
 
-Via GIT:
+Install Swoole (don't use PECL installation for use Swoole with FastWork):
 
     git clone https://github.com/swoole/swoole-src.git
     cd swoole-src
@@ -33,23 +36,21 @@ Via GIT:
     ./configure
     make && make install
 
-E adicione extension=swoole.so ao php.ini.
+Add extension=swoole.so to php.ini.
 
-Via PECL:
+[Swoole Installation (Swoole Doc)](https://github.com/swoole/swoole-src/wiki/Installing)
 
-    pecl install swoole
+**Install FastWork**
 
-https://github.com/swoole/swoole-src/wiki/Installing
-
-Depois de instalar o Swoole, clone o projeto FastWork:
+From composer:
 
     composer require anthraxisbr/swoole-fastwork
 
-Ou:
+Or:
 
     git clone https://github.com/AnthraxisBR/swoole-fastwork
 
-Ou:
+Or:
 
     {
          "require" : {
@@ -60,9 +61,9 @@ Ou:
 ### TODO
 
 * Upload no Packagist.
-* Criar script de instalação
-* Criar imagem docker 100% operacional para permitir uso no Windows.
-* Testar em MacOS
+* Installation Script
+* Docker image 100% for Swoole on Windows.
+* Test on MacOS
 
 
 
