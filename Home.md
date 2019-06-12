@@ -9,7 +9,7 @@ The FastWork framework provides some native fetures:
 3. Doctrine ORM, own QueryBuilder.
 4. GraphQL. 
 5. Task/Queues.
-6. Assync programm PHP ([FastWork Async](https://github.com/AnthraxisBR/fastwork-async))
+6. Async programming with PHP ([FastWork Async](https://github.com/AnthraxisBR/fastwork-async))
 7. Unificador PAAS (AWS, GCP e Azure)
 8. Custom Injection
 9. Cloud Functions Python, NodeJS e GO packages
