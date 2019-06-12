@@ -1,5 +1,3 @@
-O SwooleFastWork é um framework feito em PHP em cima da estrutura do [Swoole](https://www.swoole.co.uk/docs/).
-
 ### Summary
 
 The FastWork framework provides some native fetures:
