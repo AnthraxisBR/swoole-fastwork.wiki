@@ -50,6 +50,10 @@ Extra SSL configs:
 
    open_http2_protocol: true
 
+ ### All Options of Configurations
+
+  [List of all Options of configuration to FastWork](https://github.com/AnthraxisBR/swoole-fastwork/wiki/Configurations/all) 
+
 
 
  
