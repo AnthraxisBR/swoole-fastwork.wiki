@@ -1,4 +1,5 @@
 * [Architecture](https://github.com/AnthraxisBR/swoole-fastwork/wiki/Architecture)
+* [FwGenerator](https://github.com/AnthraxisBR/swoole-fastwork/wiki/Generator)
 * [Configurations](https://github.com/AnthraxisBR/swoole-fastwork/wiki/Configurations)
 * [Routing](https://github.com/AnthraxisBR/swoole-fastwork/wiki/Routing)
 * [Actions](https://github.com/AnthraxisBR/swoole-fastwork/wiki/Actions)
